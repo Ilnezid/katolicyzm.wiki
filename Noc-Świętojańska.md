@@ -1,0 +1,2 @@
+Wigilia św. Jana to święto obchodzone w nocy z 23 na 24 czerwca, będące próbą zasymilowania przez katolicyzm pogańskich obchodów Nocy Kupalnej.
+Kościół, nie mogąc wykorzenić z obyczajowości ludowej corocznych obchodów pogańskiej Sobótki, podjął próbę zasymilowania święta z obrzędowością chrześcijańską. Nadano Kupalnocce patrona Jana Chrzciciela, i zaczęto nawet zwać go Kupałą, z racji tego, że stosował chrzest w formie rytualnej kąpieli.
