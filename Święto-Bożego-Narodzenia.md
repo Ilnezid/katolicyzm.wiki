@@ -1,0 +1,4 @@
+więto Bożego Narodzenia - 25 grudnia to nie narodziny Jezusa.
+Sol Invictus czyli z łacińskiego Słońce Niezwyciężone to bóstwo rzymskie, łączące cechy greckiego Apollona i indoirańskiego Mitry. Był to potężny kult, łączący w sobie elementy mitraizmu, kultu El Gabala i bóstwa solarnego Sol. Kult Sol Invictus sprawowany był u schyłku cesarstwa, wprowadzony w 254 przez cesarza Aureliana. Dekretem z 7 marca 321 Konstantyn Wielki wprowadził niedzielę jako oficjalnie święto Sol Invictus - dies Solis.
+Obchodzenie święta Sol Invictus, przypadającego 25 grudnia, pierwszy raz jest źródłowo poświadczone w 354 za panowania cesarza Juliana Apostaty. Kościół wykożystał ogromną popularność tego święta pogańskiego i pod koniec IV wieku przepisał obchodzenie w tym dniu świąt Bożego Narodzenia.
+Jeśli chozi o naszych słowiańskich przodków, to mniej więcej wtedy obchodzili oni święto przesilenia letniego, jedno z najważniejszych wtedy świąt.
