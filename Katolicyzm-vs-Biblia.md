@@ -1,0 +1,1 @@
+Autorami tekstów są osoby głównie z grupy na facebooku "Wiara tak, religia nie".
