@@ -1,0 +1,1 @@
+Kult Słońca, tak silny we wszystkich religiach politeistycznych, nie zakończył się wraz z nadejściem chrześcijaństwa. Na widok symbolu słońca, nadal ludzie klękają, oddając mu hołd, tym symbolem w dzisiejszych czasach jest właśnie monstrancja.
