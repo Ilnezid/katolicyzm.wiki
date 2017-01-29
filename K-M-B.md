@@ -1,0 +1,2 @@
+K+M+B dlaczego właściwie piszemy inicjały trzech króli?
+Zwyczaj pisania na drzwiach K M B, czyli imion trzech króli: Kacper, Melchior i Baltazar. Tradycja ta wywodzi się wprost z czasów pogańskich, gdy nad drzwiami umieszczano symbole ochronne. Sam dobór liter też nie jest przypadkowy, gdyż litery KMB odpowiadają runom gebo, ehwaz i berkanan, symbolom właśnie ochronnym, które już wcześniej były umieszczane nad wejściem. Księża po prostu zmienili znaczenie.
