@@ -1,0 +1,2 @@
+Swastyka zamiast krzyża.
+W ciągu pierwszych trzech wieków n. e., swastyka była jedyną formą krzyża używaną przez chrześcijan w katakumbach i kościołach. Symbol ten jednoczył ich podczas prześladowań. Kościół nie uznawał krzyża za symbol religijny aż do VI wieku n. e., gdy chrześcijaństwo stało się religią państwową Rzymian. W samym Rzymie znajdują się katakumby pierwszych chrześcijan, zdobione swastykami.
